@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "patches": [
+    {
+      "id": "sonic-frontiers-persian",
+      "name": "فارسی‌ساز Sonic Frontiers",
+      "gameId": "sonic-frontiers",
+      "version": "1.0.1",
+      "compatibleGameVersions": [
+        "*"
+      ],
+      "description": "فارسی‌ساز Sonic Frontiers از تیم Sonic Hotspot (SHRDG). نسخه دقیق بازیِ آزمایش‌شده و هش فایل‌های اصلی ثبت نشده است؛ برنامه پیش از نصب تأیید صریح سازگاری می‌گیرد.",
+      "asset": "sonic-frontiers-persian-1.0.1.zip",
+      "sha256": "1b847fea55bd99ce482c16286fa65fadfc9666e00f2662a8b12d33be3f0d40a9",
+      "size": 52179357
+    }
+  ]
+}
